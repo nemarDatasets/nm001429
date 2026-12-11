@@ -1,0 +1,22 @@
+{
+  "TaskName": "voicesynthctrl",
+  "SamplingFrequency": 100.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "SpikeBandPower": {
+      "HighPassHz": 250,
+      "LowPassHz": 5000,
+      "Referencing": "Linear Regression Referencing (LRR)",
+      "BinSizeMs": 10,
+      "Normalization": "Log-transformed, rolling 10s z-scored, 1.5s causal sigmoid smoothed"
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 216.7,
+  "RecordingType": "discontinuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 256,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

@@ -1,0 +1,44 @@
+{
+  "Name": "Data for: An instantaneous voice synthesis neuroprosthesis",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Maitreyee Wairagkar",
+    "Nicholas Card",
+    "Tyler Singer-Clark",
+    "Xianda Hou",
+    "Carrina Iacobacci",
+    "Lee Miller",
+    "Leigh Hochberg",
+    "David Brandman",
+    "Sergey Stavisky"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Upstream Dryad Preprocessing",
+      "Description": "250 Hz high-pass filtering and binned spike-band power / threshold-crossing extraction"
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "BIDS-iEEG BrainVision conversion and NeuralReport QC"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.2280gb64f",
+      "DOI": "10.5061/dryad.2280gb64f",
+      "Version": "7"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.2280gb64f",
+    "https://doi.org/10.1038/s41586-025-09127-3",
+    "https://doi.org/10.1101/2024.08.14.607690"
+  ],
+  "HowToAcknowledge": "Please cite the original Dryad data release in SourceDatasets and the primary publication in ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "A participant with amyotrophic lateral sclerosis (ALS) and severe dysarthria (referred to as 'T15'), who gave informed consent, was enrolled in the BrainGate2 clinical trial (ClinicalTrials.gov Identifier: NCT00912041). This pilot clinical trial was approved under an Investigational Device Exemption (IDE) by the US Food and Drug Administration (Investigational Device Exemption #G090003). Permission was also granted by the Institutional Review Boards at the University of California, Davis (protocol #1843264) and Mass General Brigham (#2009P000505)."
+  ]
+}
