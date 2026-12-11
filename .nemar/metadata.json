@@ -1,0 +1,95 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Maitreyee Wairagkar": {
+      "orcid": "0000-0002-9546-2843"
+    },
+    "Nicholas Card": {},
+    "Tyler Singer-Clark": {
+      "orcid": "0000-0001-8636-5075"
+    },
+    "Xianda Hou": {
+      "orcid": "0009-0002-2066-8561"
+    },
+    "Carrina Iacobacci": {
+      "orcid": "0000-0003-1690-6272"
+    },
+    "Lee Miller": {},
+    "Leigh Hochberg": {},
+    "David Brandman": {},
+    "Sergey Stavisky": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.2280gb64f",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41586-025-09127-3",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2024.08.14.607690",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001429",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001429",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data for: An instantaneous voice synthesis neuroprosthesis",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "13.31 GB (95 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Processed intracortical electrophysiology from a BrainGate2 clinical trial participant with ALS and severe dysarthria, who was implanted with four 64-channel Utah microelectrode arrays in left ventral precentral gyrus. The dataset contains normalized 10 ms binned spike-band power (100 Hz, 256 channels) across 38 post-implant day sessions (47 recordings, about 38.8 hours), recorded during an instantaneous voice-synthesis brain-to-voice neuroprosthesis study. It is a BIDS-iEEG derivative conversion of the Dryad release and includes text cue events and a vocalization control experiment.",
+  "methods_description": "Intracortical spike-band power was recorded from four 64-channel Utah arrays (regions v6v, M1, 55b, d6v). Upstream preprocessing applied 250 Hz high-pass filtering and extracted binned spike-band power and threshold crossings. The signals were log-transformed, normalized and causally smoothed in 10 ms bins, then converted to discontinuous BrainVision BIDS-iEEG runs.",
+  "keywords": [
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "speech neuroprosthesis"
+    },
+    {
+      "term": "amyotrophic lateral sclerosis"
+    },
+    {
+      "term": "spike-band power"
+    },
+    {
+      "term": "voice synthesis"
+    }
+  ],
+  "source_hash": "92f984c8071cb4bfd7f9767f943dd9267275ef3707314bac79e1507107bb0d5b"
+}
