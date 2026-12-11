@@ -1,2 +1,5 @@
+1.0.1  2026-12-11
+  - Track BrainVision .vhdr and .vmrk header files as regular Git per .gitattributes.
+
 1.0.0 2026-12-11
   - Initial BIDS-iEEG derivative conversion of 47 neural spike-band-power files (38.7705 h) from Dryad doi:10.5061/dryad.2280gb64f (v7), omitting all audio/microphone/decoder artifacts.
