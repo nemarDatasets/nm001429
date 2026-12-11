@@ -1,0 +1,232 @@
+onset	duration	trial_type	cued_sentence
+0.000000	16.500000	Training data	We should make a family budget.
+16.500000	16.820000	Training data	What are you watching tonight?
+33.320000	16.880000	Training data	How much interest did you pay?
+50.200000	25.540000	Training data	We were lucky there were very few casualties.
+75.740000	18.710000	Training data	How many American states can you name?
+94.450000	19.290000	Training data	Everything will be different next year.
+113.740000	14.500000	Training data	Tax benefits for everyone.
+128.240000	15.530000	Training data	Think twice before you go there.
+143.770000	32.240000	Training data	My experience is not as good as yours.
+176.010000	28.910000	Training data	There were many women in the line.
+204.920000	25.960000	Training data	What exactly do you mean by that?
+230.880000	33.400000	Training data	They will close the testing service soon.
+264.280000	31.020000	Training data	We should report this company for invasion.
+295.300000	28.510000	Training data	States in the north have more of this.
+323.810000	23.330000	Training data	What is your budget for this game season?
+347.140000	13.480000	Training data	Why won't you make a decision?
+360.620000	13.080000	Training data	Today was a good day for everyone.
+373.700000	18.110000	Training data	They wanted to get married in Dallas.
+391.810000	29.200000	Training data	I am especially feeling bad for her.
+421.010000	21.930000	Training data	She is an important person in the college.
+442.940000	34.570000	Training data	The system has to deal with it for a long time.
+477.510000	16.280000	Training data	It is a difficult situation.
+493.790000	8.120000	Training data	Thank you for your service.
+501.910000	16.480000	Training data	They have a luxury home in the city.
+518.390000	13.460000	Training data	This is important for our company.
+531.850000	19.830000	Training data	They run a local recycling program.
+551.680000	22.090000	Training data	I don't know which version to believe.
+573.770000	22.230000	Training data	Division of work is important for any married couple.
+596.000000	18.770000	Training data	I find it easier to work with children.
+614.770000	16.900000	Training data	I basically enjoyed everything there.
+631.670000	17.000000	Training data	It can be hard to get through college.
+648.670000	12.980000	Training data	I will work late tonight.
+661.650000	20.620000	Training data	They gave me some more time to finish it.
+682.270000	15.760000	Training data	I am originally from the country.
+698.030000	13.040000	Training data	What brings you here today?
+711.070000	16.510000	Training data	Which topic did you want to discuss?
+727.580000	15.860000	Training data	Mostly just young people enjoy that.
+743.440000	17.890000	Training data	Put away everything in its place.
+761.330000	19.390000	Training data	I want you to stay because we need you here.
+780.720000	12.640000	Training data	They made an interesting decision.
+793.360000	16.420000	Training data	I was telling you about what happened last month.
+809.780000	16.290000	Training data	This budget is important for the company.
+826.070000	17.400000	Training data	I find this policy very unusual.
+843.470000	16.380000	Training data	How was your experience growing up in New York?
+859.850000	9.040000	Training data	Is there any confusion?
+868.890000	17.530000	Training data	I saw the classical play last month.
+886.420000	18.540000	Training data	Let's spend some quality time there.
+904.960000	17.960000	Evaluation trial	We have been thinking about our budget.
+922.920000	16.750000	Evaluation trial (free response)	I slept very well, thank you.
+939.670000	13.930000	Evaluation trial (free response)	My wife is very peaceful.
+953.600000	15.680000	Evaluation trial (free response)	She is also doing too much.
+969.280000	15.680000	Evaluation trial	I will look at it later.
+984.960000	17.830000	Evaluation trial	I cannot deal with it right now.
+1002.790000	20.820000	Evaluation trial	I have twenty seven kids in my class.
+1023.610000	12.320000	Evaluation trial	The sun will come out soon.
+1035.930000	15.620000	Evaluation trial	All teams gave their best.
+1051.550000	16.000000	Evaluation trial	I will order the food myself.
+1067.550000	15.040000	Evaluation trial	Are you coming with us now?
+1082.590000	12.680000	Evaluation trial	He is the middle child.
+1095.270000	14.490000	Evaluation trial	Everything will change with time.
+1109.760000	28.680000	Evaluation trial	Did it snow at your place last year?
+1138.440000	19.210000	Evaluation trial	I have known them for a long time.
+1157.650000	22.690000	Evaluation trial	I left my car there for you to find.
+1180.340000	25.940000	Evaluation trial	I believe that people need to work hard on this.
+1206.280000	14.340000	Evaluation trial	It doesn't matter to me.
+1220.620000	16.030000	Evaluation trial	I work close to your home.
+1236.650000	23.430000	Evaluation trial	You say it's easy but I find it quite hard.
+1260.080000	18.270000	Evaluation trial	We are watching the game, what are you doing?
+1278.350000	15.650000	Evaluation trial	My baby needs to eat now.
+1294.000000	18.780000	Evaluation trial	I plan to visit my parents soon.
+1312.780000	10.490000	Evaluation trial	To each their own.
+1323.270000	24.500000	Evaluation trial	I wanted to read that book for a while.
+1347.770000	15.180000	Evaluation trial	We don't know what will happen.
+1362.950000	20.300000	Evaluation trial	I think I like this book more now.
+1383.250000	24.910000	Evaluation trial	I know for a fact that it is not true.
+1408.160000	26.740000	Evaluation trial	Do you trust me to do the right thing?
+1434.900000	24.310000	Evaluation trial	I will be going away for a couple of days.
+1459.210000	21.440000	Evaluation trial	Let's try doing this another way.
+1480.650000	14.630000	Evaluation trial	This was his third crime.
+1495.280000	18.530000	Evaluation trial	Put this in a trash bag outside.
+1513.810000	21.660000	Evaluation trial	Place this above that other art piece.
+1535.470000	16.810000	Evaluation trial	I wish I had known this before.
+1552.280000	22.270000	Evaluation trial	I want to pick the best place to live.
+1574.550000	19.190000	Evaluation trial	My team will give you a call soon.
+1593.740000	24.850000	Evaluation trial	Nothing is better than some good food.
+1618.590000	23.260000	Evaluation trial	My music teacher thinks this is great.
+1641.850000	23.870000	Evaluation trial	You must finish your work by the evening.
+1665.720000	21.060000	Evaluation trial	Can you please show me your new car?
+1686.780000	18.200000	Evaluation trial	This is the house I was talking about.
+1704.980000	15.210000	Evaluation trial	You have not changed one bit.
+1720.190000	22.480000	Evaluation trial	She is a business person.
+1742.670000	22.870000	Evaluation trial	Can you check all the cards, please?
+1765.540000	18.610000	Evaluation trial	I have some good news for you.
+1784.150000	19.130000	Evaluation trial	People will not find it funny.
+1803.280000	18.960000	Evaluation trial	I don't think we should try that first.
+1822.240000	22.970000	Evaluation trial	I never thought I would have to say this.
+1845.210000	14.030000	Evaluation trial	Do you remember anything else?
+1859.240000	18.730000	Evaluation trial (free response)	I enjoy all types of books.
+1877.970000	15.240000	Evaluation trial (free response)	No, I have not yet.
+1893.210000	27.510000	Evaluation trial (free response)	I really have a lot of amazing friends, don't I?
+1920.720000	20.650000	Evaluation trial	Why don't you wait for me outside?
+1941.370000	20.820000	Evaluation trial	We have known each other since we were kids.
+1962.190000	16.910000	Evaluation trial	They will close this case soon.
+1979.100000	23.810000	Evaluation trial	I think she will be better at this job.
+2002.910000	20.120000	Evaluation trial	We must watch what we say there.
+2023.030000	23.540000	Evaluation trial	I see only one problem with this right now.
+2046.570000	15.150000	Evaluation trial	I have known him all my life.
+2061.720000	19.920000	Evaluation trial	When did you write this, it's really good.
+2081.640000	15.940000	Evaluation trial	I thought we should talk about this.
+2097.580000	20.710000	Evaluation trial	I know this because I worked on it.
+2118.290000	21.380000	Evaluation trial	I don't think we made a wrong choice.
+2139.670000	20.420000	Evaluation trial	Let's meet there in four hours.
+2160.090000	18.550000	Evaluation trial	I have seen this somewhere before.
+2178.640000	18.520000	Evaluation trial	Most likely it will be more trouble.
+2197.160000	23.340000	Evaluation trial	I went through all the papers you sent me.
+2220.500000	24.360000	Evaluation trial	I never thought I would vote for them.
+2244.860000	20.220000	Evaluation trial	I will tell you all about it later.
+2265.080000	18.990000	Evaluation trial	Do you care to tell us why?
+2284.070000	23.730000	Evaluation trial	I don't know anything more about it than you.
+2307.800000	13.640000	Evaluation trial	Let me be very clear.
+2321.440000	18.250000	Evaluation trial	It seems quite important to you.
+2339.690000	21.900000	Evaluation trial	I will finish this in the future.
+2361.590000	24.960000	Evaluation trial	Would you mind getting my clothes for me?
+2386.550000	24.340000	Evaluation trial	How many weeks are you working this year?
+2410.890000	15.570000	Evaluation trial	Give me that piece of paper.
+2426.460000	14.630000	Evaluation trial	Do you want some company?
+2441.090000	16.770000	Evaluation trial	I have this vision for the future.
+2457.860000	19.030000	Evaluation trial	She came first in the whole class.
+2476.890000	16.920000	Evaluation trial	He was found at the crime scene.
+2493.810000	22.910000	Evaluation trial	You seem to spend a lot of time there.
+2516.720000	31.020000	Evaluation trial	I am driving over there right now.
+2547.740000	20.390000	Evaluation trial	He told me he enjoyed the game.
+2568.130000	14.890000	Evaluation trial	They paid me for a month.
+2583.020000	25.660000	Evaluation trial	I like to go for a walk more than running.
+2608.680000	22.330000	Evaluation trial	There are many crime shows on the TV.
+2631.010000	20.710000	Evaluation trial	We should know what they are working on.
+2651.720000	25.240000	Evaluation trial	There is nothing left for us to do.
+2676.960000	21.530000	Evaluation trial	I want to get a house close to my office.
+2698.490000	28.950000	Evaluation trial	Do you mind watching the kids for a bit?
+2727.440000	17.140000	Evaluation trial	I believe you; I always have.
+2744.580000	13.080000	Evaluation trial	What is under this house?
+2757.660000	19.280000	Evaluation trial	I don't even know half of the real story.
+2776.940000	29.230000	Evaluation trial	A house on that side of the city will cost more.
+2806.170000	19.350000	Evaluation trial	You might want to finish this soon.
+2825.520000	14.910000	Evaluation trial	It seems that way at times.
+2840.430000	20.700000	Evaluation trial	I need more time to think about this.
+2861.130000	21.490000	Evaluation trial	We can come to help you with it.
+2882.620000	18.040000	Evaluation trial	I read to my kids every day.
+2900.660000	12.480000	Evaluation trial	I don't mind it at all.
+2913.140000	20.600000	Evaluation trial	I don't think I have seen you around here.
+2933.740000	11.490000	Evaluation trial	I don't mind the cost.
+2945.230000	16.660000	Evaluation trial	You need help more than I do.
+2961.890000	18.510000	Evaluation trial	All I know about him is just this.
+2980.400000	18.140000	Evaluation trial	I haven't heard from him for four weeks.
+2998.540000	19.200000	Evaluation trial	I want to play this new game.
+3017.740000	25.420000	Evaluation trial	We want to sell our house and look for a new one.
+3043.160000	17.770000	Evaluation trial	Not a word to anyone, please.
+3060.930000	22.390000	Evaluation trial	I can give you mine for the time being.
+3083.320000	14.300000	Evaluation trial	I am here, just turn around.
+3097.620000	24.300000	Evaluation trial	I'm not sure what you are talking about.
+3121.920000	29.200000	Evaluation trial	Maybe I will be able to help you with it.
+3151.120000	15.140000	Evaluation trial	Get back here right now.
+3166.260000	16.740000	Evaluation trial	I am very close to my family.
+3183.000000	10.950000	Evaluation trial (mimed speech)	I can't find my car.
+3193.950000	16.370000	Evaluation trial (mimed speech)	I always knew what this was about.
+3210.320000	9.810000	Evaluation trial (mimed speech)	Don't get me wrong.
+3220.130000	21.500000	Evaluation trial (mimed speech)	My cat has been watching me from there.
+3241.630000	13.660000	Evaluation trial (mimed speech)	I love my kids very much.
+3255.290000	15.430000	Evaluation trial (mimed speech)	I really mean what I said.
+3270.720000	16.510000	Evaluation trial (mimed speech)	It is very clear to me.
+3287.230000	17.790000	Evaluation trial (mimed speech)	I wish you good luck.
+3305.020000	19.370000	Evaluation trial (mimed speech)	It is just a part of my job.
+3324.390000	16.590000	Evaluation trial (mimed speech)	Did you find what you were looking for?
+3340.980000	33.530000	Training data	Why does it matter so much to you?
+3374.510000	19.980000	Training data	Why does it matter so much to you?
+3394.490000	19.600000	Training data	Why does it matter so much to you?
+3414.090000	20.280000	Training data	Why does it matter so much to you?
+3434.370000	20.400000	Training data	Why does it matter so much to you?
+3454.770000	18.710000	Training data	Why does it matter so much to you?
+3473.480000	19.590000	Training data	Why does it matter so much to you?
+3493.070000	17.520000	Training data	Why does it matter so much to you?
+3510.590000	18.200000	Training data	Why does it matter so much to you?
+3528.790000	18.720000	Training data	Why does it matter so much to you?
+3547.510000	18.990000	Training data	Why does it matter so much to you?
+3566.500000	21.880000	Training data	There's a point of over kill.
+3588.380000	22.090000	Training data	It had held onto a small portion.
+3610.470000	27.730000	Training data	And in a lot of cases several people's lives were saved.
+3638.200000	17.960000	Training data	Just go someplace for the day.
+3656.160000	23.740000	Training data	Actually I am reading a couple of different books.
+3679.900000	7.380000	Training data	It's the glasses.
+3687.280000	18.260000	Training data	I have nothing to say about this.
+3705.540000	14.180000	Training data	Is everything still pretty square?
+3719.720000	11.910000	Training data	I don't have boys.
+3731.630000	20.430000	Training data	I made some of them with regular wigs.
+3752.060000	19.230000	Training data	My wife and I did have a budget.
+3771.290000	12.290000	Training data	These do not disappoint.
+3783.580000	30.820000	Training data	Things that happen cause a person not to try.
+3814.400000	20.320000	Training data	I guess one of the differences I see is money.
+3834.720000	18.770000	Training data	There's a ring and you buy a present.
+3853.490000	16.170000	Training data	Rats mice problems in car garages.
+3869.660000	23.090000	Training data	In the newspaper they have a leisure section.
+3892.750000	20.860000	Training data	It doesn't seem like very many people went.
+3913.610000	11.840000	Training data	Canada has socialized medicine.
+3925.450000	8.780000	Training data	Thoroughly enjoy.
+3934.230000	13.400000	Training data	And they were not really fighting.
+3947.630000	12.580000	Training data	I don't get too many.
+3960.210000	10.960000	Training data	But you probably do.
+3971.170000	21.470000	Training data	The insurgents often exaggerate battlefield casualties.
+3992.640000	10.080000	Training data	Avoid toxic relations.
+4002.720000	19.050000	Training data	Now it's different because I live here.
+4021.770000	13.410000	Training data	You're just a youngster then.
+4035.180000	9.610000	Training data	But mine was freeze.
+4044.790000	11.740000	Training data	Hope you enjoyed it.
+4056.530000	9.590000	Training data	A strange case that.
+4066.120000	12.600000	Training data	She asked me if I want to.
+4078.720000	12.330000	Training data	They like just the traditional.
+4091.050000	15.590000	Training data	Their statistics aren't very accurate.
+4106.640000	9.460000	Training data	That fund these things.
+4116.100000	14.330000	Training data	In the operating room a lot.
+4130.430000	13.910000	Training data	I did a lot of growing up there.
+4144.340000	15.900000	Training data	I think it's interesting to look at.
+4160.240000	12.150000	Training data	I've just been doing it.
+4172.390000	7.810000	Training data	Investigative reporting.
+4180.200000	10.650000	Training data	I didn't make the jury.
+4190.850000	19.950000	Training data	And we just had a regular old typewriter.
+4210.800000	18.720000	Training data	I'm sure all the eggs are in it.
+4229.520000	11.170000	Training data	One is bad enough.
+4240.690000	15.420000	Training data	I don't have a lot of time to do it.
+4256.110000	10.280000	Training data	And there was much rejoicing.
+4266.390000	15.540000	Training data	Our kids might be in a great school.
+4281.930000	14.100000	Training data	The lake life appealed to me.

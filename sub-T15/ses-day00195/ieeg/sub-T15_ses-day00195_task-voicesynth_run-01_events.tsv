@@ -1,0 +1,306 @@
+onset	duration	trial_type	cued_sentence
+0.000000	9.390000	Training data (50-word vocab)	I hope it is you.
+9.390000	5.520000	Training data (50-word vocab)	You up?
+14.910000	12.570000	Training data (50-word vocab)	Is my nurse very hungry?
+27.480000	10.510000	Training data (50-word vocab)	They need it coming.
+37.990000	9.990000	Training data (50-word vocab)	I need good glasses.
+47.980000	12.680000	Training data (50-word vocab)	Bring my music here, please.
+60.660000	8.020000	Training data (50-word vocab)	Am I right?
+68.680000	11.460000	Training data (50-word vocab)	I do feel it.
+80.140000	11.910000	Training data (50-word vocab)	I am coming right up.
+92.050000	11.950000	Training data (50-word vocab)	Yes, it is good.
+104.000000	8.420000	Training data (50-word vocab)	I need my music.
+112.420000	14.150000	Training data (50-word vocab)	I do need you.
+126.570000	10.300000	Training data (50-word vocab)	Do not clean it.
+136.870000	12.370000	Training data (50-word vocab)	How is that going?
+149.240000	22.240000	Training data (50-word vocab)	I hope my family is closer.
+171.480000	17.480000	Training data (50-word vocab)	What do you do here?
+188.960000	17.770000	Training data (50-word vocab)	I do not have hope.
+206.730000	10.390000	Training data (50-word vocab)	It is right.
+217.120000	11.500000	Training data (50-word vocab)	Bring my nurse.
+228.620000	21.170000	Training data (50-word vocab)	Are you coming up here.
+249.790000	9.570000	Training data (50-word vocab)	I feel bad here.
+259.360000	16.110000	Training data (50-word vocab)	You are not okay.
+275.470000	14.880000	Training data (50-word vocab)	You have it like that.
+290.350000	21.400000	Training data (50-word vocab)	I hope I have good family.
+311.750000	13.940000	Training data (50-word vocab)	Not coming up.
+325.690000	20.180000	Training data (50-word vocab)	You do not need glasses.
+345.870000	17.330000	Training data (50-word vocab)	Is my nurse closer?
+363.200000	10.390000	Training data (50-word vocab)	You are what?
+373.590000	13.080000	Training data (50-word vocab)	They hope they have my faith.
+386.670000	8.850000	Training data (50-word vocab)	You are no good.
+395.520000	15.970000	Training data (50-word vocab)	What is it you need?
+411.490000	13.630000	Training data (50-word vocab)	They are not thirsty.
+425.120000	20.440000	Training data (50-word vocab)	I hope my nurse is here.
+445.560000	21.320000	Training data (50-word vocab)	Is my music good?
+466.880000	15.250000	Training data (50-word vocab)	Where are my glasses?
+482.130000	14.500000	Training data (50-word vocab)	They are coming closer.
+496.630000	17.260000	Training data (50-word vocab)	They do not have faith.
+513.890000	18.340000	Training data (50-word vocab)	Bring my family here, please.
+532.230000	9.290000	Training data (50-word vocab)	I am here.
+541.520000	20.120000	Training data (50-word vocab)	My family is not very tired.
+561.640000	16.680000	Training data (50-word vocab)	How do you have it?
+578.320000	13.100000	Training data (50-word vocab)	They do okay.
+591.420000	20.220000	Training data (50-word vocab)	That is like success.
+611.640000	13.080000	Training data (50-word vocab)	How am I going outside?
+624.720000	20.120000	Training data (50-word vocab)	You need it right here.
+644.840000	10.040000	Training data (50-word vocab)	You have no computer.
+654.880000	11.900000	Training data (50-word vocab)	Do you have success?
+666.780000	13.950000	Training data (50-word vocab)	I hope my nurse is comfortable.
+680.730000	7.770000	Training data (50-word vocab)	Do it please.
+688.500000	13.520000	Training data (50-word vocab)	They hope I am closer.
+702.020000	9.740000	Training data (50-word vocab)	Where is my hope?
+711.760000	11.350000	Training data (50-word vocab)	I like that here.
+723.110000	12.550000	Training data (50-word vocab)	They hope it is okay.
+735.660000	17.290000	Training data (50-word vocab)	Please tell my nurse I am good.
+752.950000	18.500000	Training data (50-word vocab)	Tell my family they feel hungry.
+771.450000	11.480000	Training data (50-word vocab)	No, you are not going.
+782.930000	8.670000	Training data (50-word vocab)	You have music.
+791.600000	10.810000	Training data (50-word vocab)	You clean it up.
+802.410000	10.940000	Training data (50-word vocab)	Do you like music?
+813.350000	10.350000	Training data (50-word vocab)	Do you need help here?
+823.700000	11.150000	Training data (50-word vocab)	I feel very tired.
+834.850000	8.900000	Training data (50-word vocab)	What do they have?
+843.750000	10.240000	Training data (50-word vocab)	That is it.
+853.990000	8.930000	Training data (50-word vocab)	What do you have?
+862.920000	7.470000	Training data (50-word vocab)	That is yes.
+870.390000	9.170000	Training data (50-word vocab)	My family is good.
+879.560000	9.350000	Training data (50-word vocab)	Are you right here?
+888.910000	10.440000	Training data (50-word vocab)	You feel very bad.
+899.350000	8.210000	Training data (50-word vocab)	I need that.
+907.560000	12.070000	Training data (50-word vocab)	I hope they are closer.
+919.630000	7.930000	Training data (50-word vocab)	I am clean.
+927.560000	10.110000	Training data (50-word vocab)	No, I am not hungry.
+937.670000	12.180000	Training data (50-word vocab)	Are they very thirsty?
+949.850000	14.720000	Training data (50-word vocab)	You hope they are not here.
+964.570000	10.620000	Training data (50-word vocab)	How is my nurse?
+975.190000	11.650000	Training data (50-word vocab)	I hope that you are.
+986.840000	12.360000	Training data (50-word vocab)	You do not like my nurse.
+999.200000	11.620000	Training data (50-word vocab)	They need it right here.
+1010.820000	9.400000	Training data (50-word vocab)	Do they have family?
+1020.220000	9.150000	Training data (50-word vocab)	Are you coming up?
+1029.370000	9.520000	Training data (50-word vocab)	Not here please.
+1038.890000	10.990000	Training data (50-word vocab)	Are you very hungry?
+1049.880000	26.900000	Training data (50-word vocab)	I feel you.
+1076.780000	25.500000	Training data (50-word vocab)	Tell my nurse you are not hungry.
+1102.280000	11.290000	Training data (50-word vocab)	Not bad, right?
+1113.570000	13.180000	Training data (50-word vocab)	They are not tired.
+1126.750000	10.710000	Training data (50-word vocab)	It is what they have.
+1137.460000	11.540000	Training data (50-word vocab)	My nurse is not going.
+1149.000000	14.650000	Training data (50-word vocab)	Yes, I am very good.
+1163.650000	13.820000	Training data (50-word vocab)	How do they do it right?
+1177.470000	14.350000	Training data (50-word vocab)	They like my glasses like that.
+1191.820000	8.650000	Training data (50-word vocab)	They feel comfortable.
+1200.470000	11.060000	Training data (50-word vocab)	My computer is not good.
+1211.530000	9.570000	Training data (50-word vocab)	They are right outside.
+1221.100000	14.230000	Training data (50-word vocab)	Tell my nurse you are not comfortable.
+1235.330000	11.370000	Training data (50-word vocab)	They are coming right up.
+1246.700000	10.190000	Training data (50-word vocab)	Do I have success?
+1256.890000	15.280000	Training data (50-word vocab)	You hope you have my faith.
+1272.170000	15.400000	Training data (50-word vocab)	You hope my nurse is good.
+1287.570000	10.800000	Training data (50-word vocab)	My family is okay.
+1298.370000	8.180000	Training data (50-word vocab)	What do you need?
+1306.550000	11.720000	Training data (50-word vocab)	Please bring my family here.
+1318.270000	9.210000	Training data (50-word vocab)	They are not coming.
+1327.480000	10.080000	Training data (50-word vocab)	I do not like music.
+1337.560000	7.980000	Training data (50-word vocab)	You need glasses.
+1345.540000	9.480000	Training data (50-word vocab)	I do have hope.
+1355.020000	8.910000	Training data (50-word vocab)	They have no faith.
+1363.930000	9.170000	Training data (50-word vocab)	Hope you do good.
+1373.100000	12.770000	Training data (50-word vocab)	What do I tell my family?
+1385.870000	42.190000	Training data (50-word vocab)	It is not bad.
+1428.060000	32.220000	Training data (50-word vocab)	Please tell my nurse I am hungry.
+1460.280000	12.690000	Training data (50-word vocab)	I hope my family is good.
+1472.970000	21.850000	Training data (50-word vocab)	What do you have here?
+1494.820000	11.830000	Training data (50-word vocab)	How do you like that?
+1506.650000	14.430000	Training data (50-word vocab)	I tell you I am thirsty.
+1521.080000	8.790000	Training data (50-word vocab)	Are they very hungry?
+1529.870000	23.830000	Training data (50-word vocab)	Is my family coming?
+1553.700000	14.100000	Training data (50-word vocab)	I hope you have good glasses.
+1567.800000	7.810000	Training data (50-word vocab)	Clean up it.
+1575.610000	19.320000	Training data (50-word vocab)	Hope you have it.
+1594.930000	15.030000	Training data (50-word vocab)	I hope my nurse is closer.
+1609.960000	18.490000	Training data (50-word vocab)	What music is it?
+1628.450000	8.760000	Training data (50-word vocab)	I do not like that.
+1637.210000	15.420000	Training data (50-word vocab)	Yes, my family is going here.
+1652.630000	9.850000	Training data (50-word vocab)	Where they are going.
+1662.480000	12.400000	Training data (50-word vocab)	I hope you are here.
+1674.880000	8.220000	Training data (50-word vocab)	Please bring it.
+1683.100000	8.850000	Training data (50-word vocab)	Where it is?
+1691.950000	14.780000	Training data (50-word vocab)	I hope you like my family.
+1706.730000	8.200000	Training data (50-word vocab)	Where you going?
+1714.930000	13.570000	Training data (50-word vocab)	Bring my glasses here, please.
+1728.500000	10.870000	Training data (50-word vocab)	I hope that you like it.
+1739.370000	12.910000	Training data (50-word vocab)	I hope they are coming.
+1752.280000	19.050000	Training data (50-word vocab)	You do not need that.
+1771.330000	16.850000	Training data (50-word vocab)	Tell my nurse you do not feel thirsty.
+1788.180000	10.780000	Training data (50-word vocab)	They do not have my faith.
+1798.960000	8.730000	Training data (50-word vocab)	I do not need it.
+1807.690000	10.200000	Training data (50-word vocab)	My hope is my success.
+1817.890000	17.110000	Training data (50-word vocab)	They hope my family is okay.
+1835.000000	11.950000	Training data (50-word vocab)	You are not very hungry.
+1846.950000	14.060000	Training data (50-word vocab)	No, I do not feel very tired.
+1861.010000	13.250000	Training data (50-word vocab)	I like how comfortable you are.
+1874.260000	16.750000	Training data (50-word vocab)	Please tell my family I am coming.
+1891.010000	10.720000	Training data (50-word vocab)	I like my success.
+1901.730000	17.340000	Training data (50-word vocab)	Please tell my nurse I am comfortable.
+1919.070000	10.810000	Training data (50-word vocab)	Goodbye, I am going.
+1929.880000	11.980000	Evaluation trial	I am where I need to be right now.
+1941.860000	20.260000	Evaluation trial	The child tried to play with me today.
+1962.120000	14.500000	Evaluation trial	Have you seen any such thing?
+1976.620000	13.810000	Evaluation trial	People will be here on time.
+1990.430000	17.800000	Evaluation trial	Having been through it, I am sure.
+2008.230000	17.060000	Evaluation trial	Every house I have seen is big.
+2025.290000	11.600000	Evaluation trial	Do you like my new voice?
+2036.890000	9.800000	Evaluation trial	What choice does she have?
+2046.690000	13.070000	Evaluation trial	My car is getting quite old.
+2059.760000	15.880000	Evaluation trial	Our group plans to go there next week.
+2075.640000	9.900000	Evaluation trial	I could come back later.
+2085.540000	14.340000	Evaluation trial	I have never heard of it really.
+2099.880000	12.030000	Evaluation trial	It was a great year for them.
+2111.910000	15.650000	Evaluation trial	I will keep this with me for now.
+2127.560000	11.980000	Evaluation trial	She said she will need more time.
+2139.540000	13.190000	Evaluation trial	I know it is hard to come by.
+2152.730000	9.180000	Evaluation trial	It would take us years.
+2161.910000	14.110000	Evaluation trial	This is my voice, how do I sound?
+2176.020000	10.560000	Evaluation trial	I didn't know this was true.
+2186.580000	13.480000	Evaluation trial	It will be more trouble for us.
+2200.060000	15.060000	Evaluation trial	I don't think it is any less time.
+2215.120000	13.190000	Evaluation trial	The whole house will change.
+2228.310000	12.840000	Evaluation trial	I know everything you told them.
+2241.150000	9.880000	Evaluation trial	You have a great job.
+2251.030000	11.130000	Evaluation trial	Have they seen the paper?
+2262.160000	11.210000	Evaluation trial	Give me some more time, please.
+2273.370000	16.780000	Evaluation trial	I like this kind of food very much.
+2290.150000	11.990000	Evaluation trial	Everything is not about money.
+2302.140000	14.570000	Evaluation trial	You must believe me about this.
+2316.710000	17.460000	Evaluation trial	I did that a lot when we were young.
+2334.170000	14.760000	Evaluation trial	My friend told me not to go.
+2348.930000	11.220000	Evaluation trial	When is your family coming?
+2360.150000	14.640000	Evaluation trial	It grew a lot over the last year.
+2374.790000	12.010000	Evaluation trial	How many teams do you have?
+2386.800000	11.150000	Evaluation trial	Yes, I felt the same way.
+2397.950000	13.530000	Evaluation trial	Do you know how much would it cost?
+2411.480000	10.130000	Evaluation trial	This is our family home.
+2421.610000	11.960000	Evaluation trial	Do you need anything else?
+2433.570000	13.840000	Evaluation trial	I wanted to get more work done.
+2447.410000	9.540000	Evaluation trial	I might leave early.
+2456.950000	13.560000	Evaluation trial	There is a bug in my code.
+2470.510000	11.300000	Evaluation trial	Enjoy your day at the beach.
+2481.810000	11.040000	Evaluation trial	She walks with a cane.
+2492.850000	10.120000	Evaluation trial	Have you seen the broom?
+2502.970000	16.290000	Evaluation trial	The dog would lick the bone.
+2519.260000	28.050000	Evaluation trial (free response)	It made me feel happy and it felt like my real voice.
+2547.310000	24.220000	Evaluation trial (free response)	Yes, it did as much as it could at this point.
+2571.530000	13.020000	Evaluation trial (free response)	The first two are right.
+2584.550000	31.740000	Evaluation trial (free response)	I want to thank you for all your hard work this month to make this happen.
+2616.290000	12.140000	Evaluation trial	Cooking is a good life skill.
+2628.430000	16.060000	Evaluation trial	Since when do you play this game?
+2644.490000	14.480000	Evaluation trial	I used to enjoy my walks.
+2658.970000	12.110000	Evaluation trial	I will write the paper now.
+2671.080000	14.730000	Evaluation trial	It will not happen for a few hours.
+2685.810000	11.840000	Evaluation trial	I love my house very much.
+2697.650000	12.400000	Evaluation trial	I can't help you with your work.
+2710.050000	15.960000	Evaluation trial	That is a great name for a baby.
+2726.010000	9.500000	Evaluation trial	It is not the same.
+2735.510000	10.740000	Evaluation trial	I don't know what to say.
+2746.250000	8.740000	Evaluation trial	Let's go home now.
+2754.990000	8.420000	Evaluation trial	Long time no see.
+2763.410000	13.520000	Evaluation trial	We tried to move it a little.
+2776.930000	13.800000	Evaluation trial	I am taking half a day off.
+2790.730000	12.050000	Evaluation trial	Believe me, it will cost you more.
+2802.780000	9.950000	Evaluation trial	The jury went in early.
+2812.730000	11.020000	Evaluation trial	You must be paid for the job.
+2823.750000	15.130000	Evaluation trial	I have read this book a while ago.
+2838.880000	9.050000	Evaluation trial	This name means a lot.
+2847.930000	15.630000	Evaluation trial	Keep trying hard till you get it.
+2863.560000	13.340000	Evaluation trial	Gone are the days of phone calls.
+2876.900000	14.250000	Evaluation trial	Do you own a house and a car?
+2891.150000	10.480000	Evaluation trial	Everything got very quiet.
+2901.630000	15.290000	Evaluation trial	I enjoyed working on this case.
+2916.920000	14.350000	Evaluation trial	Can you point me to the drug store?
+2931.270000	9.570000	Evaluation trial	Read everything you can.
+2940.840000	11.370000	Evaluation trial	They wanted to change the name.
+2952.210000	12.830000	Evaluation trial	Would you like to watch an old movie?
+2965.040000	11.300000	Evaluation trial	She was very kind to me.
+2976.340000	12.850000	Evaluation trial	Can you come to get me, please?
+2989.190000	12.620000	Evaluation trial	My family will be here soon.
+3001.810000	13.500000	Evaluation trial	My friend will help me make the choice.
+3015.310000	13.120000	Evaluation trial	I saw two people in the room.
+3028.430000	12.760000	Evaluation trial	Anything can be used in this case.
+3041.190000	7.350000	Evaluation trial	We have found it.
+3048.540000	16.010000	Evaluation trial	I hope everything is as it should be.
+3064.550000	16.080000	Evaluation trial	Give me a call should you need anything.
+3080.630000	15.190000	Evaluation trial	I will live at my best friend's house.
+3095.820000	14.070000	Evaluation trial	I will try to make it look nice.
+3109.890000	6.910000	Evaluation trial (mimed speech)	Please, let's go.
+3116.800000	6.520000	Evaluation trial (mimed speech)	You have changed.
+3123.320000	13.020000	Evaluation trial (mimed speech)	Why do you think this is right?
+3136.340000	10.250000	Evaluation trial (mimed speech)	Nothing is wrong so far.
+3146.590000	7.780000	Evaluation trial (mimed speech)	Let's keep going.
+3154.370000	12.680000	Evaluation trial (mimed speech)	I would like to go home now.
+3167.050000	10.570000	Evaluation trial (mimed speech)	It is very clear to me.
+3177.620000	10.850000	Evaluation trial (mimed speech)	I had many days off.
+3188.470000	10.870000	Evaluation trial (mimed speech)	I was looking at it.
+3199.340000	12.910000	Evaluation trial (mimed speech)	Can you give me a call?
+3212.250000	11.500000	Training data	I am talking to you right now.
+3223.750000	10.970000	Training data	I am talking to you right now.
+3234.720000	15.650000	Training data	I am talking to you right now.
+3250.370000	15.970000	Training data	I am talking to you right now.
+3266.340000	13.570000	Training data	I am talking to you right now.
+3279.910000	15.190000	Training data	I am talking to you right now.
+3295.100000	15.320000	Training data	I am talking to you right now.
+3310.420000	14.470000	Training data	I am talking to you right now.
+3324.890000	11.490000	Training data	I am talking to you right now.
+3336.380000	12.420000	Training data	I am talking to you right now.
+3348.800000	15.740000	Training data	I am talking to you right now.
+3364.540000	15.910000	Training data	I am talking to you right now.
+3380.450000	15.420000	Evaluation trial	I am sure people will like your book.
+3395.870000	16.480000	Evaluation trial	This is more than what we wanted.
+3412.350000	15.240000	Evaluation trial	Tell kids to stay at home.
+3427.590000	18.530000	Evaluation trial	How many times did you go there?
+3446.120000	13.430000	Evaluation trial	Try looking past it.
+3459.550000	14.590000	Evaluation trial	She didn't mean anything by it.
+3474.140000	16.240000	Evaluation trial	Pick your favorite game to play.
+3490.380000	18.980000	Evaluation trial	I walk for two miles every day.
+3509.360000	13.920000	Evaluation trial	You should make up your mind.
+3523.280000	15.560000	Evaluation trial	Since when do you write on paper?
+3538.840000	13.840000	Evaluation trial	I don't want any part of this.
+3552.680000	13.490000	Evaluation trial	Thank you, that would be great.
+3566.170000	11.210000	Evaluation trial	They changed their mind.
+3577.380000	11.530000	Evaluation trial	Join me for a walk.
+3588.910000	14.650000	Evaluation trial	We are doing everything we can.
+3603.560000	10.630000	Evaluation trial	Nice to see you again.
+3614.190000	8.750000	Evaluation trial	This is called life.
+3622.940000	15.400000	Evaluation trial	There is no space for me to do work.
+3638.340000	11.440000	Evaluation trial	You should make a move now.
+3649.780000	9.160000	Evaluation trial	It was a bad choice.
+3658.940000	13.080000	Evaluation trial	I am not so sure right now.
+3672.020000	11.850000	Evaluation trial	The trouble with this plan.
+3683.870000	11.430000	Evaluation trial	We love your new house.
+3695.300000	12.960000	Evaluation trial	I think about that quite often.
+3708.260000	15.330000	Evaluation trial	I wish she could hear you now.
+3723.590000	8.830000	Evaluation trial	I believe in people.
+3732.420000	15.370000	Evaluation trial	I know my friends are there for me.
+3747.790000	13.040000	Evaluation trial	You were the first to help me.
+3760.830000	8.540000	Evaluation trial	Good job, well done.
+3769.370000	11.980000	Evaluation trial	I could say the same for you.
+3781.350000	10.670000	Evaluation trial	Watch out for the cars.
+3792.020000	10.700000	Evaluation trial	Your hard work will pay off.
+3802.720000	10.360000	Evaluation trial	I love that little baby.
+3813.080000	15.720000	Evaluation trial	People should learn to enjoy life.
+3828.800000	14.830000	Evaluation trial	Take care of our kids.
+3843.630000	42.340000	Evaluation trial	I was walking down the street.
+3885.970000	20.770000	Evaluation trial	I had some time to think some more.
+3906.740000	13.250000	Evaluation trial	They won't care what we think.
+3919.990000	15.500000	Evaluation trial	Do you want to work on it now?
+3935.490000	12.040000	Evaluation trial	Make sure you save your work.
+3947.530000	11.590000	Evaluation trial	Get everyone in my office.
+3959.120000	8.000000	Evaluation trial	Look what I found.
+3967.120000	17.390000	Evaluation trial	I did not get the last part of the talk.
+3984.510000	12.940000	Evaluation trial	I will work on this piece first.
+3997.450000	12.810000	Evaluation trial	The line goes on for a mile.
+4010.260000	11.910000	Evaluation trial	I could not see the light.
+4022.170000	13.450000	Evaluation trial (free response)	I enjoy summer the most.
+4035.620000	13.310000	Evaluation trial (free response)	I like the color blue.
+4048.930000	25.730000	Evaluation trial (free response)	I have not had a day off in more than three weeks.

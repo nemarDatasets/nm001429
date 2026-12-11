@@ -1,0 +1,16 @@
+{
+  "onset": {
+    "Description": "Trial segment start onset in concatenated discontinuous session/block recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of attempted speech go-period trial segment",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Trial split/condition description from upstream session or control block metadata"
+  },
+  "cued_sentence": {
+    "Description": "Text prompt shown to participant T15 during the trial"
+  }
+}
