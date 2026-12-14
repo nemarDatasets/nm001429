@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for: An instantaneous voice synthesis neuroprosthesis",
-  "description": "Processed intracortical electrophysiology from a BrainGate2 clinical trial participant (T15) with ALS and severe dysarthria, recorded with four 64-channel Utah microelectrode arrays in left ventral precentral gyrus. The dataset contains normalized 10 ms binned spike-band power (100 Hz, 256 channels) from 47 session/block recordings across 38 post-implant days, supporting an instantaneous voice-synthesis brain-computer interface. Data are converted to BIDS-iEEG (BrainVision) with task text cues; audio and other privacy-sensitive files are omitted.",
-  "methods_description": "Intracortical spike-band power was recorded from four 64-channel Utah arrays (256 channels; areas v6v, M1, 55b, d6v). Upstream preprocessing applied 250 Hz high-pass filtering and binned spike-band power and threshold-crossing extraction. Signals are log-transformed, normalized and causally smoothed in 10 ms bins, and stored as discontinuous BrainVision BIDS-iEEG runs.",
+  "description": "Processed intracortical recordings of normalized 10 ms binned spike-band power (100 Hz) from a BrainGate2 clinical trial participant with ALS and severe dysarthria. Signals were recorded with four 64-channel Utah microelectrode arrays in left ventral precentral gyrus, and the dataset contains 47 discontinuous BIDS-iEEG recordings across 38 sessions (about 38.8 hours). It supports work on an instantaneous voice-synthesis brain-computer interface, and includes the text cue events for the main voice synthesis task and a vocalization control experiment.",
+  "methods_description": "Spike-band power was recorded from four 64-channel Utah microelectrode arrays (256 channels covering v6v, M1, 55b and d6v) in the left ventral precentral gyrus of one participant. Upstream preprocessing applied 250 Hz high-pass filtering and extracted binned spike-band power at 10 ms resolution. The signals were log-transformed, normalized and causally smoothed. Trials were concatenated and converted to discontinuous BrainVision BIDS-iEEG runs.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,13 +30,7 @@
       "term": "intracortical recording"
     },
     {
-      "term": "iEEG"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "speech neuroprosthesis"
@@ -45,12 +39,13 @@
       "term": "Utah array"
     },
     {
-      "term": "Amyotrophic Lateral Sclerosis",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000690"
+      "term": "spike-band power"
     },
     {
-      "term": "spike-band power"
+      "term": "amyotrophic lateral sclerosis"
+    },
+    {
+      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -67,7 +62,7 @@
     {
       "identifier": "10.1101/2024.08.14.607690",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001429",
@@ -95,7 +90,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "3a126d87ff05992960f575158256e660998920e699e0ecfefcdc15c4ef5401f8"
+  "source_hash": "2fc336140590022cd794e7e4f9b3fae4eff26762c2ccb67897a3157a47a190c9"
 }
